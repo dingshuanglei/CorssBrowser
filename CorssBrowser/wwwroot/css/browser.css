@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    overflow: hidden;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    height: 100%;
+}
+
+.browser-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background-color: #2d2d2d;
+    border-bottom: 1px solid #404040;
+    gap: 8px;
+}
+
+.toolbar-left,
+.toolbar-right {
+    display: flex;
+    gap: 4px;
+}
+
+.toolbar-center {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 800px;
+}
+
+.toolbar-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background-color: #3d3d3d;
+    color: #ffffff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.toolbar-btn:hover {
+    background-color: #4d4d4d;
+}
+
+.toolbar-btn:active {
+    background-color: #5d5d5d;
+}
+
+.toolbar-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.url-input {
+    flex: 1;
+    height: 32px;
+    padding: 0 12px;
+    border: 1px solid #404040;
+    border-radius: 4px;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+.url-input:focus {
+    border-color: #0078d4;
+}
+
+.go-btn {
+    height: 32px;
+    padding: 0 16px;
+    border: none;
+    background-color: #0078d4;
+    color: #ffffff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.go-btn:hover {
+    background-color: #106ebe;
+}
+
+.go-btn:active {
+    background-color: #005a9e;
+}
+
+.tabs-container {
+    background-color: #252525;
+    border-bottom: 1px solid #404040;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.tabs-list {
+    display: flex;
+    gap: 2px;
+    padding: 4px 8px;
+}
+
+.tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background-color: #1e1e1e;
+    border-radius: 4px 4px 0 0;
+    cursor: pointer;
+    min-width: 120px;
+    max-width: 200px;
+    transition: background-color 0.2s;
+}
+
+.tab:hover {
+    background-color: #2d2d2d;
+}
+
+.tab.active {
+    background-color: #3d3d3d;
+}
+
+.tab-title {
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 13px;
+}
+
+.tab-close {
+    width: 20px;
+    height: 20px;
+    border: none;
+    background: none;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    transition: background-color 0.2s;
+}
+
+.tab-close:hover {
+    background-color: #4d4d4d;
+}
+
+.content-container {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.webview-container {
+    width: 100%;
+    background-color: #ffffff;
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+webview {
+    display: none !important;
+    border: none;
+    flex: 1;
+}
+
+webview.active {
+    display: flex !important;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4d4d4d;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5d5d5d;
+}

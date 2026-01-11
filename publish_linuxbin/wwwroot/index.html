@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浏览器</title>
+    <link rel="stylesheet" href="css/browser.css">
+</head>
+<body>
+    <div class="browser-container">
+        <div class="toolbar">
+            <div class="toolbar-left">
+                <button id="backBtn" class="toolbar-btn" title="后退">←</button>
+                <button id="forwardBtn" class="toolbar-btn" title="前进">→</button>
+                <button id="refreshBtn" class="toolbar-btn" title="刷新">↻</button>
+                <button id="homeBtn" class="toolbar-btn" title="主页">⌂</button>
+            </div>
+            <div class="toolbar-center">
+                <input type="text" id="urlInput" class="url-input" placeholder="输入网址或搜索内容">
+                <button id="goBtn" class="go-btn">前往</button>
+            </div>
+            <div class="toolbar-right">
+                <button id="newTabBtn" class="toolbar-btn" title="新建标签页">+</button>
+                <button id="closeTabBtn" class="toolbar-btn" title="关闭标签页">×</button>
+            </div>
+        </div>
+        <div class="tabs-container">
+            <div id="tabsList" class="tabs-list"></div>
+        </div>
+        <div class="content-container">
+            <div id="webviewContainer" class="webview-container"></div>
+        </div>
+    </div>
+    <script src="js/browser.js"></script>
+</body>
+</html>

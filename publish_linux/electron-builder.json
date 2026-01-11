@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/refs/heads/master/packages/app-builder-lib/scheme.json",
+  "compression": "maximum",
+  "productName": "CorssBrowser",
+  "linux": {
+    "target": [
+      "AppImage",
+      "deb",
+      "rpm"
+    ],
+    "executableArgs": [ "--no-sandbox" ],
+    "artifactName": "${productName}-${arch}-${version}.${ext}",
+    "category": "Network",
+    "description": "A simple browser application built with Electron.NET",
+    "maintainer": "CorssBrowser Team"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": "x64"
+      }
+    ]
+  }
+}

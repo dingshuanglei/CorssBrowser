@@ -1,0 +1,48 @@
+{
+  "name": "corssbrowser",
+  "productName": "CorssBrowser",
+  "build": {
+    "appId": "corssbrowser",
+    "linux": {
+      "desktop": {
+        "entry": { "Name": "CorssBrowser" }
+      },
+      "executableName": "corssbrowser"
+    },
+    "deb": {
+      "desktop": {
+        "entry": { "Name": "CorssBrowser" }
+      }
+    }
+  },
+  "description": "",
+  "version": "1.0.0",
+  "main": "main.js",
+  "author": {
+    "name": "CorssBrowser"
+  },
+  "license": "",
+  "executable": "CorssBrowser",
+  "singleInstance": true,
+  "homepage": "",
+  "splashscreen": {
+    "imageFile": ""
+  },
+  "scripts": {
+    "start": "tsc -p ."
+  },
+  "dependencies": {
+    "dasherize": "^2.0.0",
+    "electron-updater": "^6.6.2",
+    "image-size": "^1.2.1",
+    "portscanner": "^2.2.0",
+    "socket.io": "^4.8.1",
+    "electron-host-hook": "file:./ElectronHostHook"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18",
+    "electron": "30.4.0",
+    "eslint": "^9.37.0",
+    "typescript": "^5.9.3"
+  }
+}
